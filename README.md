@@ -12,6 +12,8 @@ an output commandable. **Never tested with a real board.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+PG LAB Electronics and its logo are trademarks of PG LAB Electronics S.r.l.s. This integration is unofficial and is not affiliated with, endorsed or sponsored by PG LAB Electronics S.r.l.s.
+
 ## How it works
 
 ```

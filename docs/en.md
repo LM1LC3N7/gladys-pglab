@@ -11,6 +11,8 @@ goes through the Internet.
 > for Home Assistant. Unofficial, not affiliated with PG LAB Electronics.
 > Feedback is welcome.
 
+PG LAB Electronics and its logo are trademarks of PG LAB Electronics S.r.l.s. This integration is unofficial and is not affiliated with, endorsed or sponsored by PG LAB Electronics S.r.l.s.
+
 ## What you need
 
 1. **An MQTT broker** the boards and Gladys can both reach. Two choices:

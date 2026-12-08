@@ -11,6 +11,8 @@ par Internet.
 > Electronics pour Home Assistant. Non officielle, sans lien avec PG LAB
 > Electronics. Vos retours sont les bienvenus.
 
+PG LAB Electronics et son logo sont des marques de PG LAB Electronics S.r.l.s. Cette intégration est non officielle, sans lien avec PG LAB Electronics S.r.l.s ni approuvée par PG LAB Electronics S.r.l.s.
+
 ## Ce qu'il faut
 
 1. **Un broker MQTT** que les cartes et Gladys peuvent joindre. Deux choix :

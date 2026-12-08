@@ -11,6 +11,7 @@ board nor a real broker: the tests run against a fake mqtt.js client, and
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (PG_LAB_LOGO.png, served by the Squarespace host of the site) from the header of https://www.pglab.dev/ (site found through the GitHub profile of pglab-electronics; pglab.gr, pglab.eu, pglab.net do not resolve); no brand rules; owner PG LAB Electronics S.r.l.s read in the footer of the site.
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-pglab:0.1.0`):
   the first patch release gives 0.1.1.
